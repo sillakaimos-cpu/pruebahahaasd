@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="bleedmsg"
+version="${file.jarVersion}"
+displayName="Bleed Message"
+description='''
+Muestra en rojo el mensaje "se esta desangrando" con efecto glitch cuando un jugador cae por PlayerRevive. Solo hace falta en el servidor.
+'''
+
+[[dependencies.bleedmsg]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bleedmsg]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bleedmsg]]
+    modId="playerrevive"
+    mandatory=false
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
